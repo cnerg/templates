@@ -14,9 +14,10 @@
 \newcommand\@thesistitlebigskip{0.6in}
 \newcommand{\degree}[1]{\gdef\@degree{#1}}
 \newcommand{\doctype}[1]{\gdef\@doctype{#1}}
-\newcommand{\masters}{\gdef\@doctype{A masters project report}}
-\newcommand{\prelim}{\gdef\@doctype{A preliminary report}}
-\newcommand{\dissertation}{\gdef\@doctype{A dissertation}}
+\newcommand{\committeetype}[1]{\gdef\@committeetype{#1}}
+\newcommand{\masters}{\gdef\@doctype{masters project report} \gdef\@committeetype{Masters Oral}}
+\newcommand{\prelim}{\gdef\@doctype{preliminary report} \gdef\@committeetype{Preliminary Exam}}
+\newcommand{\dissertation}{\gdef\@doctype{dissertation} \gdef\@committeetype{Final Oral}}
 \newcommand{\department}[1]{\gdef\@department{#1}}
 \newcommand{\program}[1]{\gdef\@program{#1}}
 \newcommand{\defensedate}[1]{\gdef\@defensedate{#1}}
@@ -51,7 +52,7 @@
 
       \@author \\[\@thesistitlebigskip]
 
-      \@doctype\ submitted in partial fulfillment of \\
+      A \@doctype\ submitted in partial fulfillment of \\
       the requirements for the degree of\\[\@thesistitlemedskip]
       \@degree \\[\@thesistitlemedskip]
 
@@ -62,7 +63,7 @@
       \@date
     \end{center}
     Date of oral examination: \@defensedate \\[\@thesistitlemedskip]
-    This document is approved by the following members of the Final Oral Committee:\\
+    This \@doctype\ is approved by the following members of the \@committeetype\ Committee:\\
     \showcommittee
   \end{OnehalfSpace}
 
